@@ -9,10 +9,12 @@ Welcome to the comprehensive documentation for the **POS System with Inventory &
 This wiki provides detailed information about installation, usage, features, and development:
 
 ### Getting Started
+
 - **[Installation Guide](Installation-Guide)** - Set up the system step-by-step
 - **[Quick Start](Quick-Start)** - Get up and running in 5 minutes
 
 ### User Documentation
+
 - **[User Guide](User-Guide)** - Complete guide to using the POS system
 - **[BIR Compliance](BIR-Compliance)** - Understanding Philippine tax compliance features
 - **[AI Smart Recommendations](AI-Smart-Recommendations)** - How the AI suggestion system works
@@ -20,18 +22,21 @@ This wiki provides detailed information about installation, usage, features, and
 - **[Delivery Platforms](Delivery-Platforms)** - Integrating with GrabFood and foodpanda
 
 ### Developer Documentation
+
 - **[Architecture Overview](Architecture-Overview)** - System design and structure
 - **[Database Schema](Database-Schema)** - Prisma models and relationships
 - **[API Documentation](API-Documentation)** - Backend API routes and endpoints
 - **[Contributing Guidelines](Contributing)** - How to contribute to the project
 
 ### Support & Community
+
 - **[Troubleshooting & FAQ](Troubleshooting)** - Common issues and solutions
 - **[Roadmap](Roadmap)** - Future features and development phases
 
 ## 🚀 What is This Project?
 
 This is an **open-source POS system** designed to empower Philippine SMEs with:
+
 - ✅ **Free & Transparent** - No hidden costs or vendor lock-in
 - ✅ **BIR Compliant** - Automatic tax calculations and official receipts
 - ✅ **Modern Technology** - Built with Next.js, TypeScript, and AI
@@ -64,4 +69,4 @@ See our [Contributing Guidelines](Contributing) to learn how you can help!
 
 ---
 
-Ready to get started? Head to the **[Installation Guide](Installation-Guide)** 🚀# 
+Ready to get started? Head to the **[Installation Guide](Installation-Guide)** 🚀
